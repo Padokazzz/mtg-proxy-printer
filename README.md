@@ -9,6 +9,10 @@ A partir de uma lista de cartas, o programa consulta dados e imagens na API púb
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 
+## Interface
+
+![Captura de tela da interface desktop do MTG Proxy Printer](docs/images/mtg-proxy-printer.png)
+
 ## Funcionalidades
 
 - Geração de PDFs com dimensões de carta configuráveis.
